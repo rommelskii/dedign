@@ -1,0 +1,25 @@
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 647:Plugin executed on: 'darwin'
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 648:Plugin executed with python version: '3.9.13 (v3.9.13:6de2ca5339, May 17 2022, 11:37:23) \n[Clang 13.0.0 (clang-1300.0.29.30)]'
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 649:KiCad build version: 8.0.8
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 650:Plugin version: 3.0.0
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 651:Frame repr: <wx._core.Frame object at 0x15d924700>
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 121:getting a list of all footprints on board
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U1 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R3 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C9 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Y2 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint J6 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C2 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C10 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint J7 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C1 on root level
+02-22 12:35:13 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-22 12:35:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 830:Reference designator is: VCC
+02-22 12:35:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 831:Reference number is: 2
+02-22 12:35:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 863:Sorted and filtered list:
+['VCC2']
+02-22 12:35:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 359:wx.Colour(38, 38, 38, 255)

@@ -1,0 +1,7 @@
+- [ ] test breadboarded working configuration
+- [ ] invert order and adjust pinouts 
+- [ ] construct final front panel
+- [ ] list revisions
+- [ ] order rev3
+- [ ] 3d model 
+- [ ] 3d print

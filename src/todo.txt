@@ -1,0 +1,50 @@
+
+[X] LED indication for max queue
+[ ] RTC implementation and EEPROM (bonj)
+    [X] preliminary EEPROM manipulation tests
+    [ ] Offset declaration
+    [ ] Migration of strings and other constants to EEPROM
+    [ ] RTC Implementation
+[ ] Fix paper for other nuances
+    [ ] No alert when the drink is unavailable due to stock (manual alert)
+    [ ] Modify displays
+[ ] Further paper progress
+    [ ] Schematics
+    [ ] Software development
+    [ ] RRL
+
+############INGREDIENTS#################
+1. Tea (9400mL)
+2. Creamer (10000g)
+3. Okinawa (10000g)
+4. Dark choco (3000g)
+5. Matcha (3000g)
+6. Belgian (3000g)
+7. Taro (3000g)
+8. Salted car (3000g)
+9. Cookies (3000g)
+10. Hokkaido (3000g)
+
+
+Stocks per week
+10 kilo - creamer
+10 kilo - okinawa
+
+3 kilo - 
+dark choco
+Matcha
+Dark belgian choco
+Taro
+Salted caramel
+Cookies n cream
+Hokkaido
+
+Sa winter melon syrup 1 month or less
+
+Winter melon syrup
+2.5 gallon - 1 month or less
+
+
+Sa cups naman per week
+22oz - 300 pcs
+16oz - 100 pcs

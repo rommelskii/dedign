@@ -1,0 +1,24 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "0c15e5b1-556b-428b-ae24-5950a0c384af")
+	(paper "A4")
+	(lib_symbols)
+	(no_connect
+		(at 34.29 44.45)
+		(uuid "24c2eeee-0594-4e7d-a50a-7938b32e9d7b")
+	)
+	(no_connect
+		(at 19.05 44.45)
+		(uuid "587eb405-6fd3-4dbe-8b27-b0cc0728e1f3")
+	)
+	(no_connect
+		(at 19.05 29.21)
+		(uuid "c5f6a3e4-9897-4dc3-86d1-44bdf2f39465")
+	)
+	(no_connect
+		(at 34.29 29.21)
+		(uuid "e4782dac-7a29-4ade-97f9-fee300e1b258")
+	)
+)

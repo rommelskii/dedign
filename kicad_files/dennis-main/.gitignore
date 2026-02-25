@@ -1,0 +1,16 @@
+.DS_STORE
+
+dennis-backups/*
+gerber_to_order/*
+bom/*
+dennis_smd/dennis-backups/*
+dennis_smd/gerber_to_order
+dennis_smd/bom/*
+
+dennis_user/dennis-backups/*
+dennis_user/dennis_user-backups/*
+dennis_user/gerber_to_order/*
+dennis_user/bom/*
+
+dennis_user/user/*
+dennis/user/*

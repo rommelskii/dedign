@@ -1,0 +1,8 @@
+1. fix pinouts of encoder
+2. vcc instead of ground for 7447 output
+**3 (see proposal) => implement filter design
+4. switch LED3 and LED4 addon LED
+
+==proposal==
+- create two versions of pcb, one with debounce and one without
+

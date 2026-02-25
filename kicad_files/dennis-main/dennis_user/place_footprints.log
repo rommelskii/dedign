@@ -1,0 +1,33 @@
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 647:Plugin executed on: 'darwin'
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 648:Plugin executed with python version: '3.9.13 (v3.9.13:6de2ca5339, May 17 2022, 11:37:23) \n[Clang 13.0.0 (clang-1300.0.29.30)]'
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 649:KiCad build version: 9.0.0
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 650:Plugin version: 3.0.0
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 651:Frame repr: <wx._core.Frame object at 0x145b0eee0>
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 121:getting a list of all footprints on board
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint  on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint REF** on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U5 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U1 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U2 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C2 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C1 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U4 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint IC1 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U3 on root level
+02-23 17:19:47 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint J2 on root level
+02-23 17:19:48 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 830:Reference designator is: R
+02-23 17:19:48 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 831:Reference number is: 1
+02-23 17:19:48 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 863:Sorted and filtered list:
+['R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'R7', 'R8', 'R9', 'R10', 'R11', 'R12', 'R13', 'R14', 'R15', 'R16', 'R17', 'R18', 'R19', 'R20', 'R21', 'R22', 'R23', 'R24', 'R25', 'R26', 'R27', 'R28', 'R29', 'R30', 'R31']
+02-23 17:19:48 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 359:wx.Colour(38, 38, 38, 255)
+02-23 17:19:58 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 490:'2.54'
+02-23 17:19:58 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 536:Preparing config for reference linear
+02-23 17:19:58 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 556:Saving config file
+02-23 17:19:58 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 558:Saved the config file
+02-23 17:19:58 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 901:Footprints to place:
+['R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'R7']
+02-23 17:19:58 com_github_MitjaNemec_PlaceFootprints.place_footprints 367:Starting placing with linear layout
+02-23 17:19:58 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 942:Placing complete
